@@ -5,6 +5,7 @@ services:
     ports:
       - 3002:3002
     environment:
+      FIRECRAWL_LOCAL_TOKEN: ${FIRECRAWL_LOCAL_TOKEN}
       OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       MODEL_NAME: ${MODEL_NAME:-}
