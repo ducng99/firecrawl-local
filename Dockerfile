@@ -17,5 +17,4 @@ ENV FIRECRAWL_CHROME_PATH=/usr/bin/chromium \
 
 EXPOSE 3002
 USER firecrawl
-ENTRYPOINT ["firecrawl-local"]
-CMD ["serve", "--host", "0.0.0.0", "--port", "3002", "--allowed-host", "${FIRECRAWL_LOCAL_ALLOWED_HOST}"]
+CMD ["sh", "-c", "exec firecrawl-local serve --host 0.0.0.0 --port 3002 --allowed-host \"$FIRECRAWL_LOCAL_ALLOWED_HOST\""]
